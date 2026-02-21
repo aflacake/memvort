@@ -1,0 +1,16 @@
+This is the result of my alpha code version v0.2 on February 21, 2026, 
+where I created this little history note. Thank you to those who voted
+for my smart notes project, and I'm glad you were able to work with
+this app.
+
+Features:
+- Window + Text Editor
+- Open/Save file
+- Auto-save every X seconds
+- Data/Notes folder
+- Search note (title + content)
+- Simple tags: #todo, #idea
+- Status bar (saved/modified)
+
+Best regards,
+Nazwa Shabrina Zain
